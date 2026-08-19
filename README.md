@@ -7,8 +7,8 @@ Drools Workbench (authoring UI). Part of the NNP Data Ingestion (DI) / integrati
 Published to Docker Hub on every push to `main`:
 
 ```
-docker.io/nubons/pcom-di-drools-workbench:latest
-docker.io/nubons/pcom-di-drools-workbench:latest
+docker.io/nubonativesolution/pcom-di-drools-workbench:latest
+docker.io/nubonativesolution/pcom-di-drools-workbench:latest
 ```
 
 Architecture: `linux/amd64`.
